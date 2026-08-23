@@ -10,6 +10,7 @@ A multi-label text classification solution built for the **GO DATA SCIENCE 5.0**
 - [No-LLM statement](#no-llm-statement)
 - [Approach](#approach)
 - [Results](#results)
+- [Competition ranking](#competition-ranking)
 - [Repository structure](#repository-structure)
 - [Setup](#setup)
 - [Reproducing the solution](#reproducing-the-solution)
@@ -61,6 +62,22 @@ Out-of-fold F1 at the tuned threshold (5-fold CV, `train.csv`):
 
 `S` is the easiest pillar to separate from the rest; `E` is the hardest, largely due to class imbalance and vocabulary overlap with general sustainability language.
 
+## Competition ranking
+
+Final standing on the **GO DATA SCIENCE 5.0** leaderboard:
+
+| Rank | Team | Public score | Entries |
+|------|------|--------------|---------|
+| **6** | **Aymen Ouerghi 07** | **0.80771** | 13 |
+
+<p align="center">
+  <img src="assets/leaderboard.png" alt="GO DATA SCIENCE 5.0 leaderboard — ranked 6th with a score of 0.80771" width="820">
+</p>
+
+<p align="center"><em>Public leaderboard — finished 6th (score 0.80771), up 75 places.</em></p>
+
+> The **0.80771** figure is the competition's public leaderboard score, computed on the hidden test set with the organizers' metric. The **0.633 Macro F1** reported in [Results](#results) is the local 5-fold cross-validation score on `train.csv` — the two are measured on different data with different splits, so they are listed separately.
+
 ## Repository structure
 
 ```
@@ -68,6 +85,8 @@ Out-of-fold F1 at the tuned threshold (5-fold CV, `train.csv`):
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── assets/
+│   └── leaderboard.png         # competition leaderboard screenshot
 ├── data/
 │   ├── README.md              # how to obtain the competition CSVs (not versioned here)
 │   ├── train.csv               # (gitignored) competition training data
